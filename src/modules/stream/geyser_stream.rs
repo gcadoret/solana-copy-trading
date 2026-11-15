@@ -3,8 +3,7 @@ use crate::kernel::cache::transaction_cache::TransactionCache;
 use crate::kernel::wallet::signer::SignerKeypair;
 use crate::modules::decoder::pump_fun::config::PUMP_FUN_PROGRAM_ID_PUBKEY;
 use crate::modules::decoder::transaction_decoder::TransactionDecoder;
-use crate::modules::stream::config::{FOLLOW_WALLETS, GRPC_ENDPOINT, SIMULATE_MODE};
-use crate::services::copy_process_service::CopyProcessService;
+use crate::modules::stream::config::{FOLLOW_WALLETS, GRPC_ENDPOINT, GRPC_X_TOKEN};
 use anyhow::Result;
 use futures::{SinkExt, StreamExt};
 use std::collections::HashMap;
@@ -48,7 +47,7 @@ impl GeyserStream {
                 ),
             ]);
 
-            match Self::transaction(filter, CommitmentLevel::Processed, false).await {
+            match Self::transaction(filter, CommitmentLevel::Processed).await {
                 Ok(()) => {
                     tracing::warn!("Transaction SELF stream closed, reconnecting...");
                 }
@@ -76,7 +75,7 @@ impl GeyserStream {
                 },
             )]);
 
-            match Self::transaction(filter, CommitmentLevel::Processed, true).await {
+            match Self::transaction(filter, CommitmentLevel::Processed).await {
                 Ok(()) => {
                     tracing::warn!("Transaction TARGET stream closed, reconnecting...");
                 }
@@ -90,7 +89,6 @@ impl GeyserStream {
     async fn transaction(
         filter: HashMap<String, SubscribeRequestFilterTransactions>,
         commitment: CommitmentLevel,
-        is_exec: bool,
     ) -> Result<()> {
         let mut client = Self::init_client().await?;
         let (mut subscribe, mut stream) = client.subscribe().await?;
@@ -129,10 +127,19 @@ impl GeyserStream {
                                 parsed_transaction,
                             );
 
-                            if is_exec {
-                                CopyProcessService::execute(parsed_transaction, *SIMULATE_MODE)
-                                    .await;
-                            }
+                            tracing::info!(
+                                action = ?parsed_transaction.instruction.action,
+                                wallet = %parsed_transaction.instruction.wallet,
+                                mint = %parsed_transaction.instruction.mint,
+                                sol_amount = %parsed_transaction.instruction.sol_amount,
+                                token_amount = %parsed_transaction.instruction.token_amount,
+                                price = %parsed_transaction.instruction.price,
+                                tx_fee = %parsed_transaction.tx_fee,
+                                status = ?parsed_transaction.status,
+                                slot = parsed_transaction.slot,
+                                signature = %bs58::encode(&parsed_transaction.signature).into_string(),
+                                "Observed target trade; execution is disabled"
+                            );
                         }
                     }
                 }
@@ -191,6 +198,7 @@ impl GeyserStream {
 
     async fn init_client() -> GeyserGrpcBuilderResult<GeyserGrpcClient<impl Interceptor>> {
         GeyserGrpcClient::build_from_shared(GRPC_ENDPOINT.clone())?
+            .x_token(GRPC_X_TOKEN.clone())?
             .tls_config(ClientTlsConfig::new().with_native_roots())?
             .tcp_keepalive(Some(Duration::from_secs(30)))
             .http2_keep_alive_interval(Duration::from_secs(20))

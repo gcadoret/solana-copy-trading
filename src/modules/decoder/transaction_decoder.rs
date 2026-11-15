@@ -1,8 +1,6 @@
 use crate::entities::trade::types::TradeStatus;
 use crate::kernel::cache::priority_fee_cache::PriorityFeeCache;
 use crate::kernel::utils::lamports::Lamports;
-use crate::kernel::wallet::signer::SignerKeypair;
-use crate::modules::builder::config::TIP_FEE_LAMPORTS;
 use crate::modules::decoder::config::PROGRAM_ID_PUBKEYS;
 use crate::modules::decoder::program_decoder::ProgramDecoder;
 use crate::modules::decoder::pump_fun::config::PUMP_FUN_PROGRAM_ID_PUBKEY;
@@ -59,13 +57,7 @@ impl TransactionDecoder {
             &meta.post_token_balances,
         )?;
 
-        let mut total_tx_fee = meta.fee;
-
-        if &instruction.wallet == SignerKeypair::pubkey() {
-            total_tx_fee += TIP_FEE_LAMPORTS;
-        }
-
-        let tx_fee = Lamports::lamports_to_decimal(total_tx_fee, 9);
+        let tx_fee = Lamports::lamports_to_decimal(meta.fee, 9);
 
         let parsed_transaction = ParsedTransaction {
             status: transaction_status,

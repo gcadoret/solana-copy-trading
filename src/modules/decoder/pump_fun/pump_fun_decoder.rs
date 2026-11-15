@@ -79,10 +79,6 @@ impl ProgramDecoder for PumpFunDecoder {
             return None;
         }
 
-        if FILTER_WALLETS.len() == 1 {
-            return Some(FilteredInstruction { accounts, event });
-        }
-
         for &idx in accounts {
             let Some(account) = account_keys.get(idx as usize) else {
                 continue;

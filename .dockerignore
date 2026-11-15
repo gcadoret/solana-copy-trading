@@ -37,4 +37,7 @@ protobuf-src-fake
 
 # ── Project ──
 /logs
+.env
+db_data/
+*.zip
 

@@ -1,26 +1,18 @@
-# syntax=docker/dockerfile:1.7
 FROM rust:1.88-slim
-
-ENV CARGO_INCREMENTAL=1
 
 RUN apt-get update -qq \
     && apt-get install -y --no-install-recommends \
-        libssl-dev pkg-config clang build-essential ca-certificates libpq-dev gdb \
+        build-essential ca-certificates clang libpq-dev libssl-dev pkg-config \
     && rm -rf /var/lib/apt/lists/*
+
+RUN rustup component add clippy rustfmt
 
 WORKDIR /app
 
 COPY Cargo.toml Cargo.lock ./
-COPY src                   ./src/
-COPY benches               ./benches/
-COPY .rust-toolchain.toml  ./
-
-RUN --mount=type=cache,target=/usr/local/cargo/registry \
-    cargo fetch \
-    && cargo install diesel_cli --no-default-features --features postgres \
-    && rustup show >/dev/null \
-    && rustup component add clippy rustfmt
-
+COPY .rust-toolchain.toml ./
 COPY . .
 
-RUN cargo install --locked cargo-watch
+RUN cargo fetch --locked
+
+CMD ["cargo", "run", "--locked"]

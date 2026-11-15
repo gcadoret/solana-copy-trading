@@ -1,4 +1,3 @@
-use crate::kernel::wallet::signer::SignerKeypair;
 use crate::modules::decoder::pump_fun::config::{
     PUMP_FUN_BUY, PUMP_FUN_CREATE, PUMP_FUN_PROGRAM_ID_PUBKEY, PUMP_FUN_SELL,
 };
@@ -36,9 +35,5 @@ pub static FILTER_WALLETS: LazyLock<DashSet<Pubkey>> = LazyLock::new(|| {
             }
         });
 
-    let set = DashSet::from_iter(iter);
-
-    set.insert(*SignerKeypair::pubkey());
-
-    set
+    DashSet::from_iter(iter)
 });
