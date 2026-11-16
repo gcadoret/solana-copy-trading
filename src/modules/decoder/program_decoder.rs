@@ -4,15 +4,9 @@ use crate::modules::decoder::types::{FilteredInstruction, ParsedInstruction};
 use anyhow::Result;
 use anyhow::bail;
 use solana_sdk::pubkey::Pubkey;
-use yellowstone_grpc_proto::geyser::SubscribeUpdateTransactionInfo;
 use yellowstone_grpc_proto::prelude::TokenBalance;
 
 pub trait ProgramDecoder {
-    fn filter_instructions<'a>(
-        transaction: &'a SubscribeUpdateTransactionInfo,
-        accounts: &[Pubkey],
-    ) -> Option<FilteredInstruction<'a>>;
-
     fn parse_instruction(
         transaction_status: &TradeStatus,
         instruction: &FilteredInstruction,

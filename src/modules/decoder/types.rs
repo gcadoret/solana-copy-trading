@@ -5,7 +5,8 @@ use solana_sdk::pubkey::Pubkey;
 #[derive(Debug)]
 pub struct FilteredInstruction<'a> {
     pub accounts: &'a [u8],
-    pub event: &'a [u8],
+    pub data: &'a [u8],
+    pub event: Vec<u8>,
 }
 
 #[derive(Debug)]
@@ -18,6 +19,15 @@ pub struct ParsedTransaction {
     pub priority_fee: u64,
 }
 
+#[derive(Debug, Default)]
+pub struct QuoteFees {
+    pub protocol: Decimal,
+    pub creator: Decimal,
+    pub buyback: Decimal,
+    pub holder_rewards: Decimal,
+    pub cashback: Decimal,
+}
+
 #[derive(Debug)]
 pub struct ParsedInstruction {
     pub program_id: Pubkey,
@@ -26,6 +36,11 @@ pub struct ParsedInstruction {
     pub action: TradeAction,
     pub token_amount: Decimal,
     pub token_decimals: u32,
+    pub quote_mint: Pubkey,
+    pub quote_decimals: u32,
+    pub quote_amount: Decimal,
+    pub quote_fees: QuoteFees,
+    // Legacy SOL-only projection: zero for non-SOL quotes. Observer logs use quote fields.
     pub sol_amount: Decimal,
     pub price: Decimal,
     pub trade_fee: Decimal,

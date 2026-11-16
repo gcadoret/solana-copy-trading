@@ -1,0 +1,410 @@
+{
+  "rpc": "https://api.mainnet-beta.solana.com",
+  "request": {
+    "method": "getSignaturesForAddress",
+    "limit": 10,
+    "commitment": "finalized"
+  },
+  "wallets": [
+    {
+      "wallet": "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
+      "transactions": [
+        {
+          "signature": "5BwgbQdugm5y4JcraCQDSXXxLFJ7R8Dbj4EaNPES9PQDWFy5BPE86HXQN58n7vEWkpGJCzH4TEBHAESfuV1nGdNF",
+          "slot": 469909207,
+          "block_time_utc": "2026-11-15T23:11:55+00:00",
+          "error": {
+            "InstructionError": [
+              1,
+              {
+                "Custom": 260
+              }
+            ]
+          },
+          "target_is_signer": false,
+          "invocations": [
+            {
+              "location": "outer:2",
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "discriminator": "e1f7501ed5b38488",
+              "instruction": "buy_exact_quote_in_v3",
+              "is_swap": true,
+              "actual_user": "9ET25r6RLyYKwssaxVTv7Rvyy5UCWpDFv9uXEzFGQdVR",
+              "target_is_user": false
+            }
+          ]
+        },
+        {
+          "signature": "cRdmyWg3EEw6AHjiF7VgdagArqAhxFrM4SyGttyJ7fYRyCd8vLaY4vfjJjaBM7QncLrKCkiiunXHTnMQa53vGrj",
+          "slot": 469909207,
+          "block_time_utc": "2026-11-15T23:11:55+00:00",
+          "error": {
+            "InstructionError": [
+              0,
+              {
+                "Custom": 7
+              }
+            ]
+          },
+          "target_is_signer": false,
+          "invocations": []
+        },
+        {
+          "signature": "5s1WQfk8vrmG24Cd6vgoBYq91JcJ1tg93eFjwG3jsk3byXVaCsZwaNJieYdytxMBn13uuZKQBmF4VbAD1GF87JWz",
+          "slot": 469909207,
+          "block_time_utc": "2026-11-15T23:11:55+00:00",
+          "error": {
+            "InstructionError": [
+              1,
+              {
+                "Custom": 260
+              }
+            ]
+          },
+          "target_is_signer": false,
+          "invocations": [
+            {
+              "location": "outer:2",
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "discriminator": "e1f7501ed5b38488",
+              "instruction": "buy_exact_quote_in_v3",
+              "is_swap": true,
+              "actual_user": "9ET25r6RLyYKwssaxVTv7Rvyy5UCWpDFv9uXEzFGQdVR",
+              "target_is_user": false
+            }
+          ]
+        },
+        {
+          "signature": "2dTSX65oGHNtDBpnMDK26NRiaSLJED7Gfg12MY6czsM5qKuSxd2KcBXezUGyZLLkyZkHgdNrt5nGw5SJNu3TrgeW",
+          "slot": 469909207,
+          "block_time_utc": "2026-11-15T23:11:55+00:00",
+          "error": {
+            "InstructionError": [
+              0,
+              {
+                "Custom": 7
+              }
+            ]
+          },
+          "target_is_signer": false,
+          "invocations": []
+        },
+        {
+          "signature": "2NVYQqxb1H4XNZuftBEL8jH932abZUF8kvbncuzHyk3mjmtL6vPMSM7F3wd7ZJXemBByfhNrLwwBBEsj3wQBMaHj",
+          "slot": 469909207,
+          "block_time_utc": "2026-11-15T23:11:55+00:00",
+          "error": {
+            "InstructionError": [
+              1,
+              {
+                "Custom": 260
+              }
+            ]
+          },
+          "target_is_signer": false,
+          "invocations": [
+            {
+              "location": "outer:2",
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "discriminator": "e1f7501ed5b38488",
+              "instruction": "buy_exact_quote_in_v3",
+              "is_swap": true,
+              "actual_user": "9ET25r6RLyYKwssaxVTv7Rvyy5UCWpDFv9uXEzFGQdVR",
+              "target_is_user": false
+            }
+          ]
+        },
+        {
+          "signature": "2YCRi3zYm2oyHC3WHqSRdgtFyrKtpG5fyr3hBfzMDmtftC145TPRinJuMyvWwFvorttFXTbGrus5d6KWb3zuznLQ",
+          "slot": 469909207,
+          "block_time_utc": "2026-11-15T23:11:55+00:00",
+          "error": {
+            "InstructionError": [
+              1,
+              {
+                "Custom": 260
+              }
+            ]
+          },
+          "target_is_signer": false,
+          "invocations": [
+            {
+              "location": "outer:2",
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "discriminator": "e1f7501ed5b38488",
+              "instruction": "buy_exact_quote_in_v3",
+              "is_swap": true,
+              "actual_user": "9ET25r6RLyYKwssaxVTv7Rvyy5UCWpDFv9uXEzFGQdVR",
+              "target_is_user": false
+            }
+          ]
+        },
+        {
+          "signature": "2x3KwZJdqv77eqv3FiVmDJw6WvJ8fb2vkkutKbaMVgzoW8ZiFG14BdzFnFivdJSHKpyiZmbr6PShvFSEtszgwhbn",
+          "slot": 469909207,
+          "block_time_utc": "2026-11-15T23:11:55+00:00",
+          "error": {
+            "InstructionError": [
+              0,
+              {
+                "Custom": 7
+              }
+            ]
+          },
+          "target_is_signer": false,
+          "invocations": []
+        },
+        {
+          "signature": "4enWsx7c4SJX13KGGvCa4btpAFwFiB7M1LNkAAhBbwkip5PwCjaxRprKm23AzoyeoSrwArbUBfetL4roLGBwoGDW",
+          "slot": 469909207,
+          "block_time_utc": "2026-11-15T23:11:55+00:00",
+          "error": {
+            "InstructionError": [
+              1,
+              {
+                "Custom": 260
+              }
+            ]
+          },
+          "target_is_signer": false,
+          "invocations": [
+            {
+              "location": "outer:2",
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "discriminator": "e1f7501ed5b38488",
+              "instruction": "buy_exact_quote_in_v3",
+              "is_swap": true,
+              "actual_user": "9ET25r6RLyYKwssaxVTv7Rvyy5UCWpDFv9uXEzFGQdVR",
+              "target_is_user": false
+            }
+          ]
+        },
+        {
+          "signature": "5WaRUiHFh58qvMRQxJiWaft7HLcuRousWvGN3NuudTGJD78gZAHwbkWHbUEiPyD9P7KFgUda2kWy2Mgc4Euezrjo",
+          "slot": 469909207,
+          "block_time_utc": "2026-11-15T23:11:55+00:00",
+          "error": {
+            "InstructionError": [
+              0,
+              {
+                "Custom": 7
+              }
+            ]
+          },
+          "target_is_signer": false,
+          "invocations": []
+        },
+        {
+          "signature": "Cd7tmbU9iTGRfCocd157KGZAbGA5QBgEYeTcJCF5p98ti3CTTgUf9xRRNsRAVfKBsD7DAYHfr3b6FcRTYwb13U6",
+          "slot": 469909207,
+          "block_time_utc": "2026-11-15T23:11:55+00:00",
+          "error": {
+            "InstructionError": [
+              1,
+              {
+                "Custom": 260
+              }
+            ]
+          },
+          "target_is_signer": false,
+          "invocations": [
+            {
+              "location": "outer:2",
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "discriminator": "e1f7501ed5b38488",
+              "instruction": "buy_exact_quote_in_v3",
+              "is_swap": true,
+              "actual_user": "9ET25r6RLyYKwssaxVTv7Rvyy5UCWpDFv9uXEzFGQdVR",
+              "target_is_user": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wallet": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx",
+      "transactions": [
+        {
+          "signature": "5MJXpVB4zo6QBzSqPZ4ikjseD7CeoHZhgvQR18XBukiTMSmwQDo7uyheogBtUk1qdFKYgfVW1BxTELeYZC7YDdxz",
+          "slot": 469492321,
+          "block_time_utc": "2026-11-14T22:18:10+00:00",
+          "error": null,
+          "target_is_signer": false,
+          "invocations": [
+            {
+              "location": "outer:2",
+              "program": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+              "discriminator": "c62e1552b4d9e870",
+              "instruction": "buy_exact_quote_in",
+              "is_swap": true,
+              "actual_user": "92aios2R2XXhPkeBqEmwDB8EQ8sZFLBPBpt1X3N1xniD",
+              "target_is_user": false
+            }
+          ]
+        },
+        {
+          "signature": "25ww6HMTQ8T7FK5bUSGyLh8nS16xVt6LLsgNs3n1Rcf2ccVp9rshbaUESaki1G7V7KWSh1kyysBTzespjUPSx5fr",
+          "slot": 469491690,
+          "block_time_utc": "2026-11-14T22:15:54+00:00",
+          "error": null,
+          "target_is_signer": false,
+          "invocations": [
+            {
+              "location": "outer:2",
+              "program": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+              "discriminator": "c62e1552b4d9e870",
+              "instruction": "buy_exact_quote_in",
+              "is_swap": true,
+              "actual_user": "8ThdVTVAdQWvP6zb4ArT4GvdvPYfbQWrmNjtaWaiUHxm",
+              "target_is_user": false
+            }
+          ]
+        },
+        {
+          "signature": "4nJR2rjoE9hJiczfmbe86V4XEW6BjiCxyVXd6JY9DuzXf7LEbP96RW1yWCADNGLufhXcS6vkwQ3fVD34AMSSj14U",
+          "slot": 469491090,
+          "block_time_utc": "2026-11-14T22:13:43+00:00",
+          "error": null,
+          "target_is_signer": false,
+          "invocations": [
+            {
+              "location": "outer:2",
+              "program": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+              "discriminator": "c62e1552b4d9e870",
+              "instruction": "buy_exact_quote_in",
+              "is_swap": true,
+              "actual_user": "HBMngatTdY8aPyTbkyKDHqMJstJHbToXSQyWPeh7fSto",
+              "target_is_user": false
+            }
+          ]
+        },
+        {
+          "signature": "4S9SvTmQtuEWKRQgkpsAxt2yYewrU7bmxor8jWfFxfzEAicPjHUxjsRVrdRtVZ2iJqX1ekVhs26SJ3srJd3jbkdi",
+          "slot": 469490838,
+          "block_time_utc": "2026-11-14T22:12:50+00:00",
+          "error": null,
+          "target_is_signer": false,
+          "invocations": [
+            {
+              "location": "outer:2",
+              "program": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+              "discriminator": "c62e1552b4d9e870",
+              "instruction": "buy_exact_quote_in",
+              "is_swap": true,
+              "actual_user": "HsnqedEc42NYSHNcmV5ckMdcgobYMfaqNjFc4yN8qRi9",
+              "target_is_user": false
+            }
+          ]
+        },
+        {
+          "signature": "44w8BgrCJ5wJ2z8Pyyb4NUCe6W887FbrXPVuB9mVPJQAYFwaA8bRakSJsYMapjvtNTHVpnDdusBVYZfm1U3jaQER",
+          "slot": 469490243,
+          "block_time_utc": "2026-11-14T22:10:40+00:00",
+          "error": null,
+          "target_is_signer": true,
+          "invocations": [
+            {
+              "location": "inner:2:2",
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "discriminator": "5df6823ce7e940b2",
+              "instruction": "sell_v2",
+              "is_swap": true,
+              "actual_user": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx",
+              "target_is_user": true
+            }
+          ]
+        },
+        {
+          "signature": "4aWea5vpC8HpBVUHU47WrX8RfJ2JErSswGjaBaSMRLHW3UrNAXQQdVvB11tNbA5S97b5b1enwGH4XRcA27JMb52H",
+          "slot": 469490240,
+          "block_time_utc": "2026-11-14T22:10:39+00:00",
+          "error": null,
+          "target_is_signer": true,
+          "invocations": [
+            {
+              "location": "inner:2:2",
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "discriminator": "5df6823ce7e940b2",
+              "instruction": "sell_v2",
+              "is_swap": true,
+              "actual_user": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx",
+              "target_is_user": true
+            }
+          ]
+        },
+        {
+          "signature": "4z61uCqgpR9cEFRr95jZdHHHcu81JtXKRtayuSSrphM1eV79NJqNX8JJbhucNRyT51qv58kn4nQxYJmCKicZpDkX",
+          "slot": 469490239,
+          "block_time_utc": "2026-11-14T22:10:39+00:00",
+          "error": null,
+          "target_is_signer": true,
+          "invocations": [
+            {
+              "location": "inner:2:2",
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "discriminator": "5df6823ce7e940b2",
+              "instruction": "sell_v2",
+              "is_swap": true,
+              "actual_user": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx",
+              "target_is_user": true
+            }
+          ]
+        },
+        {
+          "signature": "2C8KtwaMzddu8x8kY515uk8LcR8Kqutp4DQHHjw79droYsRPZJBDj1nspuD9J9bUpnrkCCXvA38dxmf3HwzAevcp",
+          "slot": 469490236,
+          "block_time_utc": "2026-11-14T22:10:38+00:00",
+          "error": null,
+          "target_is_signer": true,
+          "invocations": [
+            {
+              "location": "inner:2:2",
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "discriminator": "5df6823ce7e940b2",
+              "instruction": "sell_v2",
+              "is_swap": true,
+              "actual_user": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx",
+              "target_is_user": true
+            }
+          ]
+        },
+        {
+          "signature": "5PCKbv4XEdazEWGojbUMrTPBLyWW5ng2iZauee8VPbpucykx6WcqSDxzAwjXKpF5RoJSScxFZNN4guAEttkW7Koz",
+          "slot": 469490233,
+          "block_time_utc": "2026-11-14T22:10:38+00:00",
+          "error": null,
+          "target_is_signer": true,
+          "invocations": [
+            {
+              "location": "inner:2:2",
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "discriminator": "5df6823ce7e940b2",
+              "instruction": "sell_v2",
+              "is_swap": true,
+              "actual_user": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx",
+              "target_is_user": true
+            }
+          ]
+        },
+        {
+          "signature": "5XFJWsftNMjf1gH2xPioEi7B78qZ7q2NgWbDbrDkGyJQFnvSW4avkVKTYJF5KpHcQYtbEgvrbeqv45XG7FXVaAf7",
+          "slot": 469490232,
+          "block_time_utc": "2026-11-14T22:10:37+00:00",
+          "error": null,
+          "target_is_signer": true,
+          "invocations": [
+            {
+              "location": "inner:2:2",
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "discriminator": "5df6823ce7e940b2",
+              "instruction": "sell_v2",
+              "is_swap": true,
+              "actual_user": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx",
+              "target_is_user": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

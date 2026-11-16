@@ -57,6 +57,24 @@ PublicNode annonce un service Yellowstone/GRPC. Un test gRPC sur `solana-yellows
 
 Pour une alternative sans abonnement API, l'application accepte n'importe quel endpoint Yellowstone compatible dans `GRPC_ENDPOINT` ainsi que son `x-token` optionnel. Aucun autre endpoint public gratuit n'a été validé dans cet audit. Un nœud Solana auto-hébergé avec plugin Geyser évite une facture de fournisseur, mais demande du matériel, de la bande passante et de la maintenance. Ne fournissez pas de jeton ou de service payant sans en vérifier les coûts et quotas.
 
+## Diagnostic des déconnexions Yellowstone
+
+L'erreur observée (`INTERNAL`, HTTP/2 `PROTOCOL_ERROR`, reset par le pair) établit que le flux a été réinitialisé à distance; elle n'établit pas pourquoi. L'intervalle de PING client à 20 s était une hypothèse plausible, car les [recommandations gRPC keepalive](https://grpc.io/docs/guides/keepalive/) déconseillent les intervalles inférieurs à une minute et les serveurs peuvent imposer un intervalle minimal. Il est passé à 5 min, avec les PING hors flux désactivés. Cette modification est plus conservative, mais sa capacité à corriger le reset PublicNode reste à confirmer avec un jeton valide.
+
+Le `main` courant ne lance qu'une souscription TARGET. Les méthodes SELF et blocks-meta ne sont pas démarrées; aucune concurrence entre plusieurs souscriptions n'explique donc à elle seule ce cas d'exécution. Les quotas PublicNode n'ont pas été vérifiés. Éviter d'activer d'autres souscriptions avant de connaître les limites du fournisseur.
+
+Les erreurs d'item gRPC et la fermeture du flux terminent maintenant la session concernée. La reconnexion applique un délai exponentiel avec jitter (environ 0,5–1 s au premier essai, plafond 60 s), remis au début après une connexion stable de 5 min. Les signatures récentes sont dédoublonnées en mémoire dans une fenêtre bornée à 10 000 entrées; ce n'est pas une déduplication persistante.
+
+## Décodage des ventes Pump.fun V2
+
+Le filtre Yellowstone `account_include` peut recevoir une transaction si un wallet suivi figure dans ses clés globales. L'attribution vérifie désormais exclusivement le champ **`user` de l'instruction de swap**, selon le programme et le discriminateur de l'IDL officielle, y compris en CPI. Un autre compte de l'instruction ou le fee payer ne suffit pas.
+
+Le [diagnostic vérifiable](diagnostics/README.md) détaille les 12 dernières signatures des logs, les captures RPC, les variantes Pump.fun/PumpSwap et les recommandations de wallets. Le rejeu déterministe de `4bpRNnH6...DM1L6SjF` reconnaît un SELL de `C5TUkUFKEJnR6XGVgw7dbGrVBEqJMPjk4WfQkg6zC18f`, jamais de cupsey. Utilisateur, mint et sens de l'événement sont recoupés avec l'instruction; les événements CPI et les logs émis par Pump sont pris en charge.
+
+Chaque événement reçu est classifié; les rejets détaillés sont au niveau DEBUG, avec un résumé cumulé INFO toutes les 60 secondes, même sans trafic et pendant les reconnexions. Activer `RUST_LOG=info,copy_trade::modules::decoder=debug,yellowstone_grpc_client=info` dans `.env`, puis relancer le processus pour utiliser le nouveau code. Garder `OBSERVE_ONLY=true`. Les variantes identifiées mais non décodées sont explicites; les quotes non-SOL ne sont pas interprétées comme des SOL.
+
+Rejeu hors réseau : `cargo run --locked --offline --example diagnose_transactions`. Tests : `cargo test --locked --offline`. Aucune clé ou connexion gRPC n'est nécessaire pour ce rejeu.
+
 ## Paper trading — étape distincte, non implémentée
 
 La simulation RPC historique valide l'exécution d'une transaction construite; elle ne simule ni portefeuille ni performance, et n'est pas appelée par ce prototype. La phase paper trading devra être ajoutée comme moteur indépendant, sans appel de soumission ni clé :

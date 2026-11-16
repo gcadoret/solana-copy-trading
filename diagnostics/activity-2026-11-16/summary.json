@@ -1,0 +1,1446 @@
+{
+  "wallets": [
+    {
+      "wallet": "4F2R4fPYnTFJtA2mu3UfT8nj6j1QM2ic1bKXVdBXEeGq",
+      "latest100_start_utc": "2026-11-15T17:07:52+00:00",
+      "latest100_end_utc": "2026-11-16T07:49:15+00:00",
+      "signatures": 100,
+      "failed": 0,
+      "audited_successful": 12,
+      "missing_successful_captures": [],
+      "own_swap_instructions": {},
+      "own_program_variants": {},
+      "own_swaps_excluded_by_filter": 0,
+      "transactions": [
+        {
+          "signature": "31nUnfmFf8nPCZxciKUDF1u49S2zbEhdc3ASf8t7CDmyceei7H9sYTCaa5jBL2uXJ7mp8PdgVKwnopVa99UvV2wN",
+          "slot": 470053595,
+          "time_utc": "2026-11-16T07:49:15+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "2YUnjM5gUidL9nUJA2vsMx81Ey4fqBWkR7pTpwZqpJRXX6MUFGf4pEwRQMMPWmTApE3EpvnbA4Fi2QX83zmRnLEf",
+          "slot": 470048959,
+          "time_utc": "2026-11-16T07:32:41+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "51u1daEKs4EwaG3yFKtwf1JQnPgywajViWcEhqe7YiRYPN7qskU6q6yhqXT9krGge2B2zzfW1Pn5bhn8F7UgmRuv",
+          "slot": 470048080,
+          "time_utc": "2026-11-16T07:29:32+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "4MB8SEUVJGPCM66WosAz8wdZNSBaoEaacV15Tst4TX5WVZdRL71rxrQ7iSoWdrtp8BppeJDUocqYK6HvZskns71v",
+          "slot": 470045867,
+          "time_utc": "2026-11-16T07:21:34+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "41MEw53pw9aBVMsJ7Ug6d1E6G5qTLGktzeFysofE7PUMdLovJ6LvyFUMw9heLtEX4yDzB2hYjgYaqR4rf9mcNepq",
+          "slot": 470041417,
+          "time_utc": "2026-11-16T07:05:38+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "61QmoFBXqSU8v5eonBNq4tWpSQdUZV5XZwKq5cMenaTZsq6Vtrhwc6qqjFWsjMXQUcBJVqDMXw1jrEsg6NXeWzWS",
+          "slot": 470036755,
+          "time_utc": "2026-11-16T06:48:57+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "45pwqam8WXAVLtGBwEYemV4yzyneYcpFkpkY2wiwR3Zw2KysNqEYGryhVtAQKXB5SzG9QY2EUf1ZVpgPWjvFVy4K",
+          "slot": 470034513,
+          "time_utc": "2026-11-16T06:40:56+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "53sUjrXhC6fSTjqaB2UxZKSssZY9ikhYamD47FHLh1pWKXKbjg9LL2SykZxGoQ97CWmARtATaT6vrcy5sKiHhc48",
+          "slot": 470028079,
+          "time_utc": "2026-11-16T06:17:50+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "3rgd8VpW9G5AEMAc7KH4Thynd24TXWf1622UNdkqv6yEfUTMM5KWpGypDvWn6d61ytzcwLAZxgSJ25ce5GAymt1T",
+          "slot": 470025711,
+          "time_utc": "2026-11-16T06:09:26+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "3B7uPW6kYpSnNW8jGrSktiUa711fGZxc8AhMRBBXR1XscCVq8BnaWExt43XWLfiujVbXTAVu9Pha5SVaBYej26oy",
+          "slot": 470024475,
+          "time_utc": "2026-11-16T06:05:01+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "MMPEBZjTTP3nEUMdPUEgnYf99wRZDacEempDshitrN5dD8fdyX6QyFyc6HsHaz8oW2fRXtwUgoUTVrqNvcYeY6j",
+          "slot": 470021160,
+          "time_utc": "2026-11-16T05:53:13+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "5n1zdjrzWCVk77YXG8LLD2d2bKyxk7CRQCbCJ9ad2HXESJaR6tSCM479ZQmgjm3yYU6HBFyADQZKgsncVPNvjVCN",
+          "slot": 470019963,
+          "time_utc": "2026-11-16T05:48:56+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        }
+      ]
+    },
+    {
+      "wallet": "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
+      "latest100_start_utc": "2026-11-16T08:03:55+00:00",
+      "latest100_end_utc": "2026-11-16T08:03:58+00:00",
+      "signatures": 100,
+      "failed": 99,
+      "audited_successful": 1,
+      "missing_successful_captures": [],
+      "own_swap_instructions": {},
+      "own_program_variants": {},
+      "own_swaps_excluded_by_filter": 0,
+      "transactions": [
+        {
+          "signature": "2JxKWrGnRm7pfdTkrNTiFMEW9Cv4Jw2Z8JfvGMjebvndRfThsTLU59MHMpn21FcNXVHDeSGK1pwiB2fBKFe4tshn",
+          "slot": 470057658,
+          "time_utc": "2026-11-16T08:03:56+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        }
+      ]
+    },
+    {
+      "wallet": "9ET25r6RLyYKwssaxVTv7Rvyy5UCWpDFv9uXEzFGQdVR",
+      "latest100_start_utc": "2026-11-16T06:26:15+00:00",
+      "latest100_end_utc": "2026-11-16T07:38:34+00:00",
+      "signatures": 100,
+      "failed": 94,
+      "audited_successful": 6,
+      "missing_successful_captures": [],
+      "own_swap_instructions": {},
+      "own_program_variants": {},
+      "own_swaps_excluded_by_filter": 0,
+      "transactions": [
+        {
+          "signature": "NpNe8smyGJu2tu5TQfunZTM6cwi26xftUeSoPrXyzz9CANsiuxiRL4pdJcr9t3n88prNsoMze35t2MxK7bgU6c1",
+          "slot": 470050609,
+          "time_utc": "2026-11-16T07:38:34+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "3Efhvsg8sywoAtnvmhVKgxrrCmAemvV4LrdgHMJcQm9MPpJJLYEoqfLfkuXNsVi8xfY48KBvaNt8fY9R8EFeVwdK",
+          "slot": 470050029,
+          "time_utc": "2026-11-16T07:36:29+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": true,
+          "trades": []
+        },
+        {
+          "signature": "4HxJ3GdDLYr9C48eWgc3My7YYQ8YVYMh2DVSn3WUhcCKZy9HPrGQ2zWmp9N3encMaWP4obJEXKr6cdKKwRAvnX4c",
+          "slot": 470030472,
+          "time_utc": "2026-11-16T06:26:24+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": true,
+          "trades": []
+        },
+        {
+          "signature": "2BsoVSj3fEqkce9R9E6cyeASNT3mUxmBArZjgPoK8FZK1ioSS2u3QFJfKkZeRTwsH6h26wey3UwHvKNyZzDk1XZV",
+          "slot": 470030472,
+          "time_utc": "2026-11-16T06:26:24+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": true,
+          "trades": []
+        },
+        {
+          "signature": "3UBNJfRpyiXn6Jn8mQPCvodkH2BE11m5xDkZTQNT6saDRqy4H7T3ttbftVEjrBGoBYFruK7v5Kfn2KGsHFyNZ3JH",
+          "slot": 470030454,
+          "time_utc": "2026-11-16T06:26:20+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": true,
+          "trades": []
+        },
+        {
+          "signature": "2VErKZMdAdGCyzQLBRLb9FL53MYV456fLGZwn6CiwNc5YgDQi3C3krC4wt4KpggnmjHLBYDyYGMGkzMvt66HFzui",
+          "slot": 470030454,
+          "time_utc": "2026-11-16T06:26:20+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": true,
+          "trades": []
+        }
+      ]
+    },
+    {
+      "wallet": "C5TUkUFKEJnR6XGVgw7dbGrVBEqJMPjk4WfQkg6zC18f",
+      "latest100_start_utc": "2026-11-16T00:31:00+00:00",
+      "latest100_end_utc": "2026-11-16T06:46:33+00:00",
+      "signatures": 100,
+      "failed": 0,
+      "audited_successful": 12,
+      "missing_successful_captures": [],
+      "own_swap_instructions": {},
+      "own_program_variants": {},
+      "own_swaps_excluded_by_filter": 0,
+      "transactions": [
+        {
+          "signature": "2BRpU6s8sKzShLg31yZvT9rERVQ9A4tfDtDozP8LmdVsJw77qXGVnYv2P1hjZxPrvYTEc7CXggnGkLsYXKP4eUmE",
+          "slot": 470036085,
+          "time_utc": "2026-11-16T06:46:33+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "5DAP6JEfUmoGkUELYaCeEDYAF17rq6n56oTDohSmZGJozXppmLXtMHH9rpzN6EGWQQNPRMbmxfDNjPUjBjVv7c4f",
+          "slot": 470036085,
+          "time_utc": "2026-11-16T06:46:33+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": true,
+          "trades": []
+        },
+        {
+          "signature": "3JXaA3HeDJdSfjj43vTj4frKkf3iSdQSKff3zRBBX8hSuB9JexELaLVSmdixp5gH8goEZyE718X3KBbd6xj9FNuT",
+          "slot": 470034532,
+          "time_utc": "2026-11-16T06:41:00+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "me9ZhQZLZPcJuwr2R4kcvsCGZT9rH6HHUj3jSqV6geYmGV4mWLBdAhkU2KysS4MmJ7e7n1xhXJECtneFXGUJvZU",
+          "slot": 470033509,
+          "time_utc": "2026-11-16T06:37:19+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "298sz3AY1QF7nzvtCRWQimy82FDtPXygSSRDtoAQrgtQSnLuFKNrwoamdLz3ma2fnq64Fy54YNAmtStCaRyZgcoT",
+          "slot": 470032302,
+          "time_utc": "2026-11-16T06:32:59+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "3qpZzfzow19z4wzM3cpEe6EhWdj5PKSU3EQjCPpPG8iY2RRTb2EYrAjnchTEY9RL3wcxSd3mpdmXEQmiW3mxw8Cv",
+          "slot": 470027909,
+          "time_utc": "2026-11-16T06:17:13+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "3EtiTe2T9A2ewsjHZScmMx3kd52nqe7FDbRhDgDcye798usdd8siLbZzfBXt9mwc5sSu3Y9zwAFAmQGbD3geY9uN",
+          "slot": 470026591,
+          "time_utc": "2026-11-16T06:12:32+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "3P5agqpGV64NQLNfzW8bbRi8T4Yh8VYspVVZdC7qovcKnTte8iS76SVqhT23jCEM1cvDK9oGjgU64byYTqz8vNb6",
+          "slot": 470024625,
+          "time_utc": "2026-11-16T06:05:34+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "np7i4FpKSC4fZAF9UXL2ZghMXqvbNeK899Z3vtfxeb5ohbotd1dqo1eaTCRxqLAg6DBLyaHxHsAoUDKGKGniEMJ",
+          "slot": 470019962,
+          "time_utc": "2026-11-16T05:48:56+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "4BxuV2TQgMK8YKzFy1MptB6K7mc1G7tmN2BRpi12yoceiFhs4Zanu1MCQQ1RpMQWbueZjKEtPHaLnNi9vtnAwV4A",
+          "slot": 470015581,
+          "time_utc": "2026-11-16T05:33:19+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "4c2XQNbmmyZYnHLZ56eosW9g1gXtRf6CVQE4SXUH8UqPwMCLje3heHSX3NbDSCnADLnFpTZcXwBvve2Am67BQZZA",
+          "slot": 470014516,
+          "time_utc": "2026-11-16T05:29:32+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "57KVX6mxTC33LHs4L4odj1Rwy8A5jPxb5Grezr7sCWKNFxUTuBfHwiTVL5n1EHgKU4k3PU82guQETyexEXXpuDLs",
+          "slot": 470011068,
+          "time_utc": "2026-11-16T05:17:07+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        }
+      ]
+    },
+    {
+      "wallet": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx",
+      "latest100_start_utc": "2026-11-14T22:05:22+00:00",
+      "latest100_end_utc": "2026-11-16T03:36:34+00:00",
+      "signatures": 100,
+      "failed": 29,
+      "audited_successful": 71,
+      "missing_successful_captures": [],
+      "own_swap_instructions": {
+        "SELL": 54,
+        "BUY": 2
+      },
+      "own_program_variants": {
+        "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P:sell_v2": 54,
+        "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P:buy_exact_quote_in_v3": 2
+      },
+      "own_swaps_excluded_by_filter": 0,
+      "transactions": [
+        {
+          "signature": "3gVBndXBPitSpQhg99LLu9wCp9TfPr9T8UuXDNzwwwqo5iaMQXxKveD8i3yh1pvgJYv7rQgKYwcHRS8F2ubXoRuE",
+          "slot": 469982995,
+          "time_utc": "2026-11-16T03:36:34+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "4gq5d3rBtse1bVbiqWJ7284NmqhUtGk1mPX43VpRmgGH6qTfY6St7BbyGZqPrbs4v8j2KfkNAak6e7PtdamE5nGQ",
+          "slot": 469982836,
+          "time_utc": "2026-11-16T03:36:01+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "2qBD26PjPfQyquDxnJQiGp7ySHUSWoULH1SqBiXMBMAaMToRyXY6pve13eszGWNJHQ7GpmTKMgoi1kyKbfjB5K36",
+          "slot": 469982387,
+          "time_utc": "2026-11-16T03:34:25+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "4SBiWFM5rBEFuNC3QUmhBK61d51rBKkECQ6srj6xNtbHXUMNBbGRnhwASCWUsABF2dFuhGUHgcFrUcvik1tBEXbT",
+          "slot": 469982183,
+          "time_utc": "2026-11-16T03:33:42+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": true,
+          "trades": []
+        },
+        {
+          "signature": "5vGCeSVa3SsEutGC4DCPozu13FKoZvhMR1YmaNwh7jQ3bPAzJfTNf6PwMuiUu6oMSZ7XCaDqud74tQfQNjovGMWw",
+          "slot": 469979812,
+          "time_utc": "2026-11-16T03:25:11+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "hdq7EHRZoTEtALzGpPbyPygRpuX6cizTN6h1VWJadA4e29a1o6XfJtS6fCEky4vDkZwaFyaoqwGsyZVfD3nmN62",
+          "slot": 469979783,
+          "time_utc": "2026-11-16T03:25:05+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "36q6i42fmKwiWJ9EU6ENrNjBrnBB1MCCTbofqMhwDcRcq8GqXEJ7H2FvAsWfS9P8nwBf9QLujqQWheEqq1xM5oB7",
+          "slot": 469979685,
+          "time_utc": "2026-11-16T03:24:43+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "4sZcJMs83vzuGSmt5BTCqFM3dYVS6c4GrQEh6qzXdvSib5F7cD3HtyWF1RngK9UheGNVYu7nrznXahCHkWoUgxgk",
+          "slot": 469979685,
+          "time_utc": "2026-11-16T03:24:43+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "5Au4xUM6HB6haRUHbZ9pNNKzHdmKQ1NUEtNjxvNAvkiRR9ZpmUr5joDwuxzf6WSXRL7baw87bjsXRwLEHjZ8B6bV",
+          "slot": 469979683,
+          "time_utc": "2026-11-16T03:24:42+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "4QUnQaqsbTeYi23h36QqhM4ZZ7s1i5B3abqMiS6JTFcDqt8euXg78gpX3mdAXpzjduJGESBCoWuWwtbd3fKs1P5g",
+          "slot": 469979680,
+          "time_utc": "2026-11-16T03:24:42+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "3MVuPc2BssisPNtZtQWiaaRh4KrJLznEce5PQ5SuywQWFa8mob7Dc9xQ1B9Y6ksQKJkU6gVL6AUiZYvvXazrv7m8",
+          "slot": 469979677,
+          "time_utc": "2026-11-16T03:24:41+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "67KFSHeCxR6BdLoerLJTmHQ6C6e4c6arimpvpgBsmAhePJPpKYrpP3dZjwWvEDt27TgbCLRJ8BL83KdAcKbMDiXR",
+          "slot": 469979675,
+          "time_utc": "2026-11-16T03:24:41+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "2b6UA8yyaMwJQRXrdcbsyK77n6cHWECN99RoNc5jK6KBNbVnHZ4sockYkBT8Xx2KbruFCxwZEKFsLQxfqGKzR2jC",
+          "slot": 469979674,
+          "time_utc": "2026-11-16T03:24:40+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "4YvEVybVKGT9MSfa9hqug6HyuH56V4VXciyKsJLz4DUxrD4ykL7AWB1BKEFXLs84C1sonBNsi4kuWdgRcEyeZrAJ",
+          "slot": 469979674,
+          "time_utc": "2026-11-16T03:24:40+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "3VPkxPUjRfPXG6XiLphtfYeFrYRtQLbBrS2VJtu4aUh5ERCvY3BMD7nY8Fq6KAaSAqDsx8QJPMmaqSDjjdnANWNt",
+          "slot": 469979673,
+          "time_utc": "2026-11-16T03:24:40+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "5kgDD8BxJt9akHnDthxAMqXfCLgwaxdX1huA7BcMNWDivVeTYGAkiPP79DBFCx7USA6ijH9jaRChQm8qkzbXaKLn",
+          "slot": 469979672,
+          "time_utc": "2026-11-16T03:24:40+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "w64d1KWX3iQRk5fjsr5RkMxFFj8Wx9cG2y4h7YkTQf4r3dPLtn6TtenCmNAqL8d4Ps91C98ecV88zCkc5gpACZ9",
+          "slot": 469979671,
+          "time_utc": "2026-11-16T03:24:40+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "TujGsE66pc2eFQhbCLMtSBAfoQ7QU9QZhmbXE6YQmTkjZPg6XMZgGs2cwAriP6iEHLWtdPBUBxzG86JnwFRZxqt",
+          "slot": 469979670,
+          "time_utc": "2026-11-16T03:24:40+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "2d6JVRBZaAkPeyEKTRip6261KpwQfA9yZeRES7jti11uDFod5YfePcUdWScwpG5wVevQRyENkXSTcGWSfMeHzRRo",
+          "slot": 469979669,
+          "time_utc": "2026-11-16T03:24:39+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "33qVoGRkix3wVnGVCZcdBLGzC26MVUcU1wszdEHZFV42tB4p7uuHcN4XkYNv8gW2DHJS1ve1ezi51nSxbo3mYuQb",
+          "slot": 469979669,
+          "time_utc": "2026-11-16T03:24:39+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "64YkknmjYK5HeHyoVEA5pUEhU2cKajYxi8yMquXSbZxHA68er3xV6F686BMvDdz9UWCr7kYggD1i7LPXLeGByhz6",
+          "slot": 469979668,
+          "time_utc": "2026-11-16T03:24:39+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "33yssNg3DTXEMc9diZx4QdwJBfwvXfscBLs45wB1LL3o1JjodUgEXXypPyb5auoLoe9FfzM2BbDvzKiGqNNsuSq8",
+          "slot": 469979667,
+          "time_utc": "2026-11-16T03:24:39+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "27VBZs2Bir6RrSZcbxgVL5F6VbuYd4uAHrwVHSwsUSWRv2FyZGrSipVPAbSkCCPnhZNhMX69ufaib7cN4BQPQGM7",
+          "slot": 469979666,
+          "time_utc": "2026-11-16T03:24:39+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "3erBtdPGzfCXPbtJeiZ6pjzvewEujnxsVT3UUUvKiDcLafs2Hp2vCoGmaFFRk9wTb6P7PJDtG582CZ3TDHtzmVfp",
+          "slot": 469979665,
+          "time_utc": "2026-11-16T03:24:39+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "121Au8weibMT24CnRKWLc24GYuDiLYE7mGMk2oBdVwur9oYhZSoXbxD4Cf2C7mrkrpwGSfC8yrR2ktWFou2ZFAE3",
+          "slot": 469979664,
+          "time_utc": "2026-11-16T03:24:38+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "3MLZcecyVA9BKTWiPABL4C6VY1xKqiLYceTNtnkKgjyWyWmx9oUcgr5RpgB7XDA44WAFSjf2PXWajrcRtspGp8G3",
+          "slot": 469979663,
+          "time_utc": "2026-11-16T03:24:38+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "3LcNVuGzRBe2yRaJJPXUZkWd3HEaF1xWDMkHdETPU3JhinTSU6KN3768hje5gfRAo1tdrhts37F54PY3PmpqLiTF",
+          "slot": 469979663,
+          "time_utc": "2026-11-16T03:24:38+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": true,
+          "trades": []
+        },
+        {
+          "signature": "4SwnpM2nQ5teg7DAnzUDzqjfUGk9MDmXXdhH1z5BwoDhU6bYJoVbjQWHS5Acg46ErYFVrwAv3pUtbxY1P5UeuqzB",
+          "slot": 469979658,
+          "time_utc": "2026-11-16T03:24:37+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "buy_exact_quote_in_v3",
+              "side": "BUY",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "5MJXpVB4zo6QBzSqPZ4ikjseD7CeoHZhgvQR18XBukiTMSmwQDo7uyheogBtUk1qdFKYgfVW1BxTELeYZC7YDdxz",
+          "slot": 469492321,
+          "time_utc": "2026-11-14T22:18:10+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "25ww6HMTQ8T7FK5bUSGyLh8nS16xVt6LLsgNs3n1Rcf2ccVp9rshbaUESaki1G7V7KWSh1kyysBTzespjUPSx5fr",
+          "slot": 469491690,
+          "time_utc": "2026-11-14T22:15:54+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "4nJR2rjoE9hJiczfmbe86V4XEW6BjiCxyVXd6JY9DuzXf7LEbP96RW1yWCADNGLufhXcS6vkwQ3fVD34AMSSj14U",
+          "slot": 469491090,
+          "time_utc": "2026-11-14T22:13:43+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "4S9SvTmQtuEWKRQgkpsAxt2yYewrU7bmxor8jWfFxfzEAicPjHUxjsRVrdRtVZ2iJqX1ekVhs26SJ3srJd3jbkdi",
+          "slot": 469490838,
+          "time_utc": "2026-11-14T22:12:50+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "44w8BgrCJ5wJ2z8Pyyb4NUCe6W887FbrXPVuB9mVPJQAYFwaA8bRakSJsYMapjvtNTHVpnDdusBVYZfm1U3jaQER",
+          "slot": 469490243,
+          "time_utc": "2026-11-14T22:10:40+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "4aWea5vpC8HpBVUHU47WrX8RfJ2JErSswGjaBaSMRLHW3UrNAXQQdVvB11tNbA5S97b5b1enwGH4XRcA27JMb52H",
+          "slot": 469490240,
+          "time_utc": "2026-11-14T22:10:39+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "4z61uCqgpR9cEFRr95jZdHHHcu81JtXKRtayuSSrphM1eV79NJqNX8JJbhucNRyT51qv58kn4nQxYJmCKicZpDkX",
+          "slot": 469490239,
+          "time_utc": "2026-11-14T22:10:39+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "2C8KtwaMzddu8x8kY515uk8LcR8Kqutp4DQHHjw79droYsRPZJBDj1nspuD9J9bUpnrkCCXvA38dxmf3HwzAevcp",
+          "slot": 469490236,
+          "time_utc": "2026-11-14T22:10:38+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "5PCKbv4XEdazEWGojbUMrTPBLyWW5ng2iZauee8VPbpucykx6WcqSDxzAwjXKpF5RoJSScxFZNN4guAEttkW7Koz",
+          "slot": 469490233,
+          "time_utc": "2026-11-14T22:10:38+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "5XFJWsftNMjf1gH2xPioEi7B78qZ7q2NgWbDbrDkGyJQFnvSW4avkVKTYJF5KpHcQYtbEgvrbeqv45XG7FXVaAf7",
+          "slot": 469490232,
+          "time_utc": "2026-11-14T22:10:37+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "55fnbcuYeepftFDrVKmZHFG4XtoEuAZzAizQhNYjhVDaRCZ4bJBDx2THGupVTpLRC71MiUw9oYr7BWXyTWewyxpn",
+          "slot": 469490232,
+          "time_utc": "2026-11-14T22:10:37+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "2CaL3f7NynF65RRNznRrV1W4HbGXbWasgzGqh9aagB8EuqhT1qjWdPLE3caeUr8HASsX5pHUzYJD3jBunN8xNHks",
+          "slot": 469490231,
+          "time_utc": "2026-11-14T22:10:37+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "5nnNR5waxLMGTzwYBJKBEJwZWqWe8SFjJqfCVZ2YECVai84g8UDpfkaQUBLxbAKzbZdcbw7Sa2eT1jT9SSYTSoyz",
+          "slot": 469490229,
+          "time_utc": "2026-11-14T22:10:37+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "29oF8BFGtQBjgXNo7YJQvkMkirMKwdeY4vpnNWBP6CmExb2dqEGBe8Y8dUQQceJ6tHYZzTb9RT1dWuWzsNWigPNX",
+          "slot": 469490228,
+          "time_utc": "2026-11-14T22:10:37+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "3vit8Bnh2LfExShWhiLhzR1p6WjtQRovPEW2sp2Cw7d8uSZYrY1HdzRPM2mUgY6JVGpjJaS5NWqnRe1sLFD38Ndq",
+          "slot": 469490228,
+          "time_utc": "2026-11-14T22:10:37+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "62HLz8BvFu1vBN3crp5ZyZSbV82p8p1TdVbdXuLWy3TUdfnY8gvKsrx4FX89NgpvUKpv2kr7sMFi3iAmMKnbvLiD",
+          "slot": 469490227,
+          "time_utc": "2026-11-14T22:10:36+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "3h8qGCEEW6wo9hAVyGjpke8vxRvcqnyMZdbwQZjYE1LXPZkcNUZTNYGxXW6Xai4SkHv97KrfBjZfTHTfiePYeBLR",
+          "slot": 469490227,
+          "time_utc": "2026-11-14T22:10:36+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "8NSm9aHxQDYpFfgWzPxXM74rMT1GHneN5Yam7RsNCb2G16KyxEVVrbCacPeskmRZPxNkzPK9iL7aK4dLReACUBN",
+          "slot": 469490227,
+          "time_utc": "2026-11-14T22:10:36+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "23r1aoHywcdWrA24G8H23f9K2qWK7xXUMB31WaGF1TvWqCDQvPCt76vpPfge8YdyX5pq21q15T2umUsd1qGTnZ3F",
+          "slot": 469490223,
+          "time_utc": "2026-11-14T22:10:36+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "1VzgTSVfDEH3DpcFp6f2U2W496uG2ppC3BtBLCRRKRvczarM8fm7XGJiNPsFeXn2s1qwgRAnQNuwFKFYribv8dU",
+          "slot": 469490223,
+          "time_utc": "2026-11-14T22:10:36+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "2tTqUozDGFeyowoNH5GQYWh4dThduUo7Fim1uyeQwruihM1oQBAFhYhaEbb4RBrDDwa8X17NkL7sTzrnt3pranhH",
+          "slot": 469490223,
+          "time_utc": "2026-11-14T22:10:36+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "mTswP9Pw8nkjMwem6KJxDuT5WwGC92tmHx4DHJvvLnhq3mXM1MBeTa6P4gpZ7mCaxjGB3JeDjrU9S7fVLk2EjVL",
+          "slot": 469490223,
+          "time_utc": "2026-11-14T22:10:36+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "2S23skt6CZP6ayCJXcMTz7jtYKcrJvhNSmruvmM5PEJLWsGECrRELFwzVdW22HR1JzmyJt6MddphmwLuzdNWRYeN",
+          "slot": 469490218,
+          "time_utc": "2026-11-14T22:10:35+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "58mJ9uJG8nV2yx9BKojoXhTbiaMbVve3JiXfhKAyvHjZXUWoYCHSwfv7n7y23xUr1YmuhvaBCZC7YUbpMz18hANM",
+          "slot": 469490217,
+          "time_utc": "2026-11-14T22:10:34+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "2WMGbXGYRuxwGa3XfqBUwcJ8XxLDNCBKFbEBLSmUbnpCayJC17ALBPqjtoMsYRAGXXq9c2q6E4DemQYxwpdGLfVn",
+          "slot": 469490217,
+          "time_utc": "2026-11-14T22:10:34+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "2ac4yGJYcyUXMK4bTUR4tNFqhLSBCtdiYsSa4zJ2UNjR2Z9ndERggBjFVn26amnbgRoj1f2SHHoqeadAaRQ2UyXp",
+          "slot": 469490213,
+          "time_utc": "2026-11-14T22:10:34+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "5wvRMyQkQU4FoW4J3KQuVDXwmo7tJYVoUBYyypZa4bdYRNPAMXgqcgSZmGgcYVGjVxEwFqzjCQfojG3ETwAziuMH",
+          "slot": 469490213,
+          "time_utc": "2026-11-14T22:10:34+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": true,
+          "trades": []
+        },
+        {
+          "signature": "58iCAnTPyQ7LqUxVzu8UVLhzpa3zGREEnPSY1Vp8rL6yENwJanzi1jpn8Rc7zQfGGcrgdyhnco5TfSXBnXTQSifF",
+          "slot": 469490209,
+          "time_utc": "2026-11-14T22:10:33+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "buy_exact_quote_in_v3",
+              "side": "BUY",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": false
+            }
+          ]
+        },
+        {
+          "signature": "5QJb8ry9htjpHVXbPjMG1KXVt9uyjnSwyCARbGQYVJGKQkfscAShDGqnwv2VLDA1TM5Sy4dRWvUHasKrK8LyemXa",
+          "slot": 469488984,
+          "time_utc": "2026-11-14T22:06:09+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "3kfRL8cHRSCoKTqyaKuhDmCiDBUw8SCu8YyVQLfWkAebftD5GbeR7dCEmtBpeKEVCxATUM6boWD4o5u6rpq7HCLH",
+          "slot": 469488957,
+          "time_utc": "2026-11-14T22:06:03+00:00",
+          "succeeded": true,
+          "filter_passes": false,
+          "target_is_signer": false,
+          "trades": []
+        },
+        {
+          "signature": "4T5zTa6W5hP3P7ExBVG2fKuzraSCAXjuSo6cJa6kT6TcCGcmSckRsd9e8zyBxu1WdhSXwpxUbmpc6ALKMkHdAdRd",
+          "slot": 469488795,
+          "time_utc": "2026-11-14T22:05:28+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "5vUnS2pXn9RsQpwXPFTRM51y9W48cNq7tYmBUHw5Ec7TLCYcnGoPvJYth7kDPhwxgZNzsRm8ZRCGQafy3K34RVVF",
+          "slot": 469488788,
+          "time_utc": "2026-11-14T22:05:27+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "5RKinqFtSR6SqPk4JU8aLVyAUGXiRsZ6vtbLrcg59dgKDq3J8d7oLWnkN9VyhapdxjghVbpFgL44mZcfvH52iGVX",
+          "slot": 469488783,
+          "time_utc": "2026-11-14T22:05:26+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "37xRtp2WzxNBv6eZV9GXcpZ8qU4whG1GiU28NbAuCs7vVfhskckPxQetcUh2EmK5ZqfpeDsVoyYa1h9DpH9ywTDv",
+          "slot": 469488781,
+          "time_utc": "2026-11-14T22:05:25+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "YZMz7vje9Jznwqbp1yjLVMz1Sak2KZgpFgYdAB7EDGSdBurpUNFofLkFxKgBznf1w2QKx6qhNeMR3ZDwTMprsQv",
+          "slot": 469488775,
+          "time_utc": "2026-11-14T22:05:24+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "5A3Rj8hfk2rtEUs2dfoDaZTybdQANnUawXnN1kzGq3zPEuKRKABjdApJERvVVTXZig1DUMD7MvpqFaW1hKJdiDaM",
+          "slot": 469488774,
+          "time_utc": "2026-11-14T22:05:24+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "3qNZxxiXMpSBPu3kfKgedtSvQbLJpvjfaer2fVrGVdpHVbapxKeiBbXzfZsGH2runsvhJZKmn5ffA85DA6WmKQQh",
+          "slot": 469488773,
+          "time_utc": "2026-11-14T22:05:24+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "3nRrZDxySSzLjsRMDjDFgHG1JV5JmdFwJYKzz3cQCNoBMVzUH6VnRamVq3bYNJ6ntc7fo1XhkqqaTYkkj8xGsPqm",
+          "slot": 469488772,
+          "time_utc": "2026-11-14T22:05:23+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "2jBc16ByKhRu18U9ovxnUTXZ3N6r2hr4cX9YifKzuz1H7E8KTXv3QE1NehGiw4nSbLp6CoPGEZpASS7NCn8NqzEW",
+          "slot": 469488771,
+          "time_utc": "2026-11-14T22:05:23+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "4uXRgXA8ZRfTViSBh99enMBWHg4rfxzMRtmcPMNSRBnDqiGDPHFmUx8xmLbZS7eqWLLwuLL5x8RzUgSrv83RBppv",
+          "slot": 469488771,
+          "time_utc": "2026-11-14T22:05:23+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "4E57cp8mDG65FdNZ12YrprM7TX1KDLvNQYR39KhpsEtTnTtQCui3yTjVJT5NojgSSpUi8VVy9uaSCjmmzgQPxCDq",
+          "slot": 469488769,
+          "time_utc": "2026-11-14T22:05:23+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "bHbuMo3KqH2bxfvtCdCSHRgZqwg2T9UFTh6pr4Fv5ojmLnHPuT9EFYHs3UzN7sbrGWoQ5gPnTPr3PG3Q3sEQ8wb",
+          "slot": 469488768,
+          "time_utc": "2026-11-14T22:05:22+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        },
+        {
+          "signature": "3vtd2i9HanXUmTs4L9bH9BrErsrLn7F4WJsqcyWw73ksRgUv6AugJmGvNgLeXabXCYiPj6TGAktwC2pyDiUhSSuo",
+          "slot": 469488768,
+          "time_utc": "2026-11-14T22:05:22+00:00",
+          "succeeded": true,
+          "filter_passes": true,
+          "target_is_signer": true,
+          "trades": [
+            {
+              "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+              "instruction": "sell_v2",
+              "side": "SELL",
+              "compatible_layout": true,
+              "event_identity_found_in_program_data": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

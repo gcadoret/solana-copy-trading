@@ -1,0 +1,69 @@
+{
+  "rpc": "https://api.mainnet-beta.solana.com",
+  "method": "getTransaction",
+  "parameters": {
+    "encoding": "json",
+    "maxSupportedTransactionVersion": 1,
+    "commitment": "finalized"
+  },
+  "capture_date_local": "2026-11-16",
+  "timezone": "Europe/Paris",
+  "fixtures": [
+    {
+      "file": "2GEPPNp1AZNumRdiGjwVSQ1QDBvqz6YJJFBUJtkzFQpXA1DwXfMaAaXqEDR8C1cCgrkh7Cu9MsohMMrRed5JQHmo.json",
+      "sha256": "a9aa563159fa42e301a8247aab990e60eb83fbd455e4cd73f846850c1d7773d8"
+    },
+    {
+      "file": "2LgFuWwmjsizfJDjcYHf4rgnqa8GWJGcHSB2XxggBQHUKHDkmReWWYD2nb6rwt94KdLBhtbxw9HhNxkCjbdE5jfT.json",
+      "sha256": "f9871f05a2f4cefd668ecbcf502a27ab0059a175e3d0320f69a3c303c4a5b526"
+    },
+    {
+      "file": "2nM4Z9UDaHbP8DDS6gHrmJZi2x1EAjbAKGAnxWRJxy5UNVTDD5gPvP1QwBABix8KRCPxn5YHvv3HD51U1kiXYfW2.json",
+      "sha256": "a8aa9b74c4bf4c67005cd3763f93c02a1228860b5e4335e3808d7e268426c8cc"
+    },
+    {
+      "file": "2WX6tB1Qf9JMihsFc6MFaTC2AQ5WGkdffBK1TSxvZbgy3cq6BuQfubA6G6VhX1Y5MLwh7fgAj7B5s2KVS8AoWsSA.json",
+      "sha256": "3a7350fa462bb4ccfa61d7f0107990a408d0e6217f9b3824b7db4cc05eba0131"
+    },
+    {
+      "file": "2xcEbGmc4hiwFjvxijPm8tiBgXqhCKj1jz2i65EJ2C4tnSU4R4gmaUbDo3LzJHL8cpEbVyhraZy3DoTXdYvk9Tsw.json",
+      "sha256": "f392c9f46812211e3700394cd99ef01a17d9a978558c3c6774774ba87781ec07"
+    },
+    {
+      "file": "3gPPvbpnBVFtiQ9L3LmEKS9DMN9s6Z3ETzbHfJ8CvtkoJ1cNXXa8swMoHywv7bJ6zDwBpadeXMqq8pEvwGAaLXGA.json",
+      "sha256": "3810798c44d93f4ee42cf7a823f1b0f225ef21673f7e773a21256aaa661fea08"
+    },
+    {
+      "file": "3wQ9nXjrrHKAhej2VeG4DubZN3umr5Wzwarup3Y8iokyP4fabxGbeF2BUQs2P2cvfguYuf1tTtGSrvQLjtYjKiy4.json",
+      "sha256": "d991aae27ab1b630bc68b6fde0fad64e7ccb6583378d614025ed3222a4cb7521"
+    },
+    {
+      "file": "4bpRNnH.json",
+      "sha256": "7c0adec4ed04334c97d0a82eed5d193ff6b556e5c314d6302eff0d204804b44b"
+    },
+    {
+      "file": "4hgDzL3rJRftzwnN6USFCTGsTCL1matiUnAGtf8SWcj44q4TiDWEMpombWZ6kznazHRHq8hBWDMgLr9DcCpwiQZV.json",
+      "sha256": "cb8e79976b8d4ce5718e44ce2b1a9e2b74fc440059b46c419d8b198b2dc1e38d"
+    },
+    {
+      "file": "4vg9aLUhYdpVw917BipAZVS5GbDgJhzZXxaJ8EyN4rQQUCLJ5U65xuZjgYuCUGRtju1GfGdHANbgaMNgsjDYmm16.json",
+      "sha256": "1b745d31bde6f5b0a98c40dde70c8e05337f01505f023de4c761f3b26aafdb47"
+    },
+    {
+      "file": "5krZFiVRMQJfrSNExSwRb1VXcJzfY4amgcfTdbQaeA8q8QA4jvPudud9dfLmr3CT3owGSxR8wA67YDijLkdHKC53.json",
+      "sha256": "bfe3738c6ecd0ab2afba20a027d749fd1e674dc84822f04a26e66edecb17f362"
+    },
+    {
+      "file": "Ax3VkZxDfBPryRTUyZSX8qpxVoB6va3ZYUUMcrVCCzQQtxwNtdrXEf66JTUoSudrarKc1h5Wnn1VxLqmUnQwZyL.json",
+      "sha256": "b66608b45064a18ae14a9ff1538e7d253bdd4ab8611093e76ea8defce7e3f441"
+    },
+    {
+      "file": "gVDX-sell-v2.json",
+      "sha256": "c64db71543c8410a4601a7a892b3c38ed35aa80b01ed38cb1882ccb5c456dcd1"
+    },
+    {
+      "file": "pBAJH2wK9u2HvYpgiTzJgg2oDi2qbNHDSkXHEtJj4M3Bg1x6AP5B2uJq2NK8ikYAk5yo99hCYJdHP9uq2bb57JK.json",
+      "sha256": "148e8dbe57d83fbc06a7afc14b9e9f738d97657746517ba0b46884ed73f4601f"
+    }
+  ]
+}

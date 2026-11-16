@@ -5,3 +5,5 @@ target/
 docs/
 db_data/
 logs/
+tests/fixtures/
+diagnostics/activity-*/transactions/

@@ -1,0 +1,327 @@
+{
+  "counters": {
+    "decode_error": 0,
+    "not_a_swap": 3,
+    "not_target_owner": 7,
+    "observed_trade": 1,
+    "total": 13,
+    "unsupported_instruction": 0,
+    "unsupported_program": 2
+  },
+  "transactions": [
+    {
+      "category": "NOT_TARGET_OWNER",
+      "details": [
+        {
+          "actual_user": "4F2R4fPYnTFJtA2mu3UfT8nj6j1QM2ic1bKXVdBXEeGq",
+          "category": "NOT_TARGET_OWNER",
+          "discriminator": "2b644913e9f66f94",
+          "instruction": "multi_hop_swap",
+          "location": "inner:3:2",
+          "program": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+          "reason": "IDL user is not monitored; global accounts and fee payer do not establish ownership; PumpSwap amount/event decoding is unsupported"
+        }
+      ],
+      "filter_wallets": [
+        "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP"
+      ],
+      "signature": "3gPPvbpnBVFtiQ9L3LmEKS9DMN9s6Z3ETzbHfJ8CvtkoJ1cNXXa8swMoHywv7bJ6zDwBpadeXMqq8pEvwGAaLXGA",
+      "slot": 469905307,
+      "trade": null
+    },
+    {
+      "category": "NOT_TARGET_OWNER",
+      "details": [
+        {
+          "actual_user": "9ET25r6RLyYKwssaxVTv7Rvyy5UCWpDFv9uXEzFGQdVR",
+          "category": "NOT_TARGET_OWNER",
+          "discriminator": "e1f7501ed5b38488",
+          "instruction": "buy_exact_quote_in_v3",
+          "location": "outer:3",
+          "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+          "reason": "IDL user is not monitored; global accounts and fee payer do not establish ownership; instruction decoder available"
+        }
+      ],
+      "filter_wallets": [
+        "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP"
+      ],
+      "signature": "2GEPPNp1AZNumRdiGjwVSQ1QDBvqz6YJJFBUJtkzFQpXA1DwXfMaAaXqEDR8C1cCgrkh7Cu9MsohMMrRed5JQHmo",
+      "slot": 469905323,
+      "trade": null
+    },
+    {
+      "category": "UNSUPPORTED_PROGRAM",
+      "details": [
+        {
+          "actual_user": null,
+          "category": "UNSUPPORTED_PROGRAM",
+          "discriminator": "0224d60000ce1100",
+          "instruction": null,
+          "location": "outer:0",
+          "program": "ComputeBudget111111111111111111111111111111",
+          "reason": "no Pump.fun or PumpSwap invocation; account_required only proves a global key is present"
+        },
+        {
+          "actual_user": null,
+          "category": "UNSUPPORTED_PROGRAM",
+          "discriminator": "0115b32f021c053d",
+          "instruction": null,
+          "location": "outer:1",
+          "program": "BevFQ2LKT3riywRANkmWWKE5dksoTkpCtn7B1uzp56A3",
+          "reason": "no Pump.fun or PumpSwap invocation; account_required only proves a global key is present"
+        },
+        {
+          "actual_user": null,
+          "category": "UNSUPPORTED_PROGRAM",
+          "discriminator": "0200000040420f00",
+          "instruction": null,
+          "location": "outer:2",
+          "program": "11111111111111111111111111111111",
+          "reason": "no Pump.fun or PumpSwap invocation; account_required only proves a global key is present"
+        }
+      ],
+      "filter_wallets": [
+        "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP"
+      ],
+      "signature": "4vg9aLUhYdpVw917BipAZVS5GbDgJhzZXxaJ8EyN4rQQUCLJ5U65xuZjgYuCUGRtju1GfGdHANbgaMNgsjDYmm16",
+      "slot": 469905323,
+      "trade": null
+    },
+    {
+      "category": "NOT_TARGET_OWNER",
+      "details": [
+        {
+          "actual_user": "4F2R4fPYnTFJtA2mu3UfT8nj6j1QM2ic1bKXVdBXEeGq",
+          "category": "NOT_TARGET_OWNER",
+          "discriminator": "2b644913e9f66f94",
+          "instruction": "multi_hop_swap",
+          "location": "inner:3:2",
+          "program": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+          "reason": "IDL user is not monitored; global accounts and fee payer do not establish ownership; PumpSwap amount/event decoding is unsupported"
+        }
+      ],
+      "filter_wallets": [
+        "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP"
+      ],
+      "signature": "4hgDzL3rJRftzwnN6USFCTGsTCL1matiUnAGtf8SWcj44q4TiDWEMpombWZ6kznazHRHq8hBWDMgLr9DcCpwiQZV",
+      "slot": 469905390,
+      "trade": null
+    },
+    {
+      "category": "NOT_TARGET_OWNER",
+      "details": [
+        {
+          "actual_user": "4F2R4fPYnTFJtA2mu3UfT8nj6j1QM2ic1bKXVdBXEeGq",
+          "category": "NOT_TARGET_OWNER",
+          "discriminator": "2b644913e9f66f94",
+          "instruction": "multi_hop_swap",
+          "location": "inner:3:2",
+          "program": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+          "reason": "IDL user is not monitored; global accounts and fee payer do not establish ownership; PumpSwap amount/event decoding is unsupported"
+        }
+      ],
+      "filter_wallets": [
+        "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP"
+      ],
+      "signature": "2nM4Z9UDaHbP8DDS6gHrmJZi2x1EAjbAKGAnxWRJxy5UNVTDD5gPvP1QwBABix8KRCPxn5YHvv3HD51U1kiXYfW2",
+      "slot": 469905432,
+      "trade": null
+    },
+    {
+      "category": "NOT_TARGET_OWNER",
+      "details": [
+        {
+          "actual_user": "4F2R4fPYnTFJtA2mu3UfT8nj6j1QM2ic1bKXVdBXEeGq",
+          "category": "NOT_TARGET_OWNER",
+          "discriminator": "2b644913e9f66f94",
+          "instruction": "multi_hop_swap",
+          "location": "inner:3:2",
+          "program": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+          "reason": "IDL user is not monitored; global accounts and fee payer do not establish ownership; PumpSwap amount/event decoding is unsupported"
+        }
+      ],
+      "filter_wallets": [
+        "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP"
+      ],
+      "signature": "2xcEbGmc4hiwFjvxijPm8tiBgXqhCKj1jz2i65EJ2C4tnSU4R4gmaUbDo3LzJHL8cpEbVyhraZy3DoTXdYvk9Tsw",
+      "slot": 469905462,
+      "trade": null
+    },
+    {
+      "category": "NOT_A_SWAP",
+      "details": [
+        {
+          "actual_user": null,
+          "category": "NOT_A_SWAP",
+          "discriminator": "623691610246ad2b",
+          "instruction": "distribute_fee_to_holders",
+          "location": "outer:2",
+          "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+          "reason": "distribute_fee_to_holders is a non-swap instruction in the official IDL"
+        }
+      ],
+      "filter_wallets": [
+        "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP"
+      ],
+      "signature": "2LgFuWwmjsizfJDjcYHf4rgnqa8GWJGcHSB2XxggBQHUKHDkmReWWYD2nb6rwt94KdLBhtbxw9HhNxkCjbdE5jfT",
+      "slot": 469905710,
+      "trade": null
+    },
+    {
+      "category": "NOT_A_SWAP",
+      "details": [
+        {
+          "actual_user": null,
+          "category": "NOT_A_SWAP",
+          "discriminator": "623691610246ad2b",
+          "instruction": "distribute_fee_to_holders",
+          "location": "outer:2",
+          "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+          "reason": "distribute_fee_to_holders is a non-swap instruction in the official IDL"
+        }
+      ],
+      "filter_wallets": [
+        "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP"
+      ],
+      "signature": "Ax3VkZxDfBPryRTUyZSX8qpxVoB6va3ZYUUMcrVCCzQQtxwNtdrXEf66JTUoSudrarKc1h5Wnn1VxLqmUnQwZyL",
+      "slot": 469905903,
+      "trade": null
+    },
+    {
+      "category": "NOT_TARGET_OWNER",
+      "details": [
+        {
+          "actual_user": "9ET25r6RLyYKwssaxVTv7Rvyy5UCWpDFv9uXEzFGQdVR",
+          "category": "NOT_TARGET_OWNER",
+          "discriminator": "e1f7501ed5b38488",
+          "instruction": "buy_exact_quote_in_v3",
+          "location": "outer:2",
+          "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+          "reason": "IDL user is not monitored; global accounts and fee payer do not establish ownership; instruction decoder available"
+        }
+      ],
+      "filter_wallets": [
+        "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP"
+      ],
+      "signature": "5krZFiVRMQJfrSNExSwRb1VXcJzfY4amgcfTdbQaeA8q8QA4jvPudud9dfLmr3CT3owGSxR8wA67YDijLkdHKC53",
+      "slot": 469906130,
+      "trade": null
+    },
+    {
+      "category": "UNSUPPORTED_PROGRAM",
+      "details": [
+        {
+          "actual_user": null,
+          "category": "UNSUPPORTED_PROGRAM",
+          "discriminator": "02c7e70000ce1100",
+          "instruction": null,
+          "location": "outer:0",
+          "program": "ComputeBudget111111111111111111111111111111",
+          "reason": "no Pump.fun or PumpSwap invocation; account_required only proves a global key is present"
+        },
+        {
+          "actual_user": null,
+          "category": "UNSUPPORTED_PROGRAM",
+          "discriminator": "0115d932021c5d2a",
+          "instruction": null,
+          "location": "outer:1",
+          "program": "BevFQ2LKT3riywRANkmWWKE5dksoTkpCtn7B1uzp56A3",
+          "reason": "no Pump.fun or PumpSwap invocation; account_required only proves a global key is present"
+        },
+        {
+          "actual_user": null,
+          "category": "UNSUPPORTED_PROGRAM",
+          "discriminator": "0200000040420f00",
+          "instruction": null,
+          "location": "outer:2",
+          "program": "11111111111111111111111111111111",
+          "reason": "no Pump.fun or PumpSwap invocation; account_required only proves a global key is present"
+        }
+      ],
+      "filter_wallets": [
+        "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP"
+      ],
+      "signature": "pBAJH2wK9u2HvYpgiTzJgg2oDi2qbNHDSkXHEtJj4M3Bg1x6AP5B2uJq2NK8ikYAk5yo99hCYJdHP9uq2bb57JK",
+      "slot": 469906130,
+      "trade": null
+    },
+    {
+      "category": "NOT_TARGET_OWNER",
+      "details": [
+        {
+          "actual_user": "9ET25r6RLyYKwssaxVTv7Rvyy5UCWpDFv9uXEzFGQdVR",
+          "category": "NOT_TARGET_OWNER",
+          "discriminator": "e1f7501ed5b38488",
+          "instruction": "buy_exact_quote_in_v3",
+          "location": "outer:2",
+          "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+          "reason": "IDL user is not monitored; global accounts and fee payer do not establish ownership; instruction decoder available"
+        }
+      ],
+      "filter_wallets": [
+        "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP"
+      ],
+      "signature": "3wQ9nXjrrHKAhej2VeG4DubZN3umr5Wzwarup3Y8iokyP4fabxGbeF2BUQs2P2cvfguYuf1tTtGSrvQLjtYjKiy4",
+      "slot": 469906316,
+      "trade": null
+    },
+    {
+      "category": "NOT_A_SWAP",
+      "details": [
+        {
+          "actual_user": null,
+          "category": "NOT_A_SWAP",
+          "discriminator": "623691610246ad2b",
+          "instruction": "distribute_fee_to_holders",
+          "location": "outer:2",
+          "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+          "reason": "distribute_fee_to_holders is a non-swap instruction in the official IDL"
+        }
+      ],
+      "filter_wallets": [
+        "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP"
+      ],
+      "signature": "2WX6tB1Qf9JMihsFc6MFaTC2AQ5WGkdffBK1TSxvZbgy3cq6BuQfubA6G6VhX1Y5MLwh7fgAj7B5s2KVS8AoWsSA",
+      "slot": 469906791,
+      "trade": null
+    },
+    {
+      "category": "OBSERVED_TRADE",
+      "details": [
+        {
+          "actual_user": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx",
+          "category": "OBSERVED_TRADE",
+          "discriminator": "5df6823ce7e940b2",
+          "instruction": "sell_v2",
+          "location": "inner:2:2",
+          "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+          "reason": "swap user matches a monitored wallet and event identity matches the instruction"
+        }
+      ],
+      "filter_wallets": [
+        "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx"
+      ],
+      "signature": "44w8BgrCJ5wJ2z8Pyyb4NUCe6W887FbrXPVuB9mVPJQAYFwaA8bRakSJsYMapjvtNTHVpnDdusBVYZfm1U3jaQER",
+      "slot": 469490243,
+      "trade": {
+        "action": "Sell",
+        "fees": {
+          "buyback": "0.00048449",
+          "cashback": "0",
+          "creator": "0.00101999",
+          "holder_rewards": "0.00101999",
+          "protocol": "0.00096899"
+        },
+        "network_fee_sol": "0.000105",
+        "quantity": "7554762.635697",
+        "quote_amount": "0.10199863",
+        "quote_decimals": 8,
+        "quote_mint": "XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2",
+        "signature": "44w8BgrCJ5wJ2z8Pyyb4NUCe6W887FbrXPVuB9mVPJQAYFwaA8bRakSJsYMapjvtNTHVpnDdusBVYZfm1U3jaQER",
+        "slot": 469490243,
+        "token": "2E5B4jyM88vmWnaDvsWCgCyR2MDYT88Cjhs1As4Vpump",
+        "wallet": "gVDXhoGbePACvSqN7CZBtQXFW9eyJwsgudPEwSydAkx"
+      }
+    }
+  ]
+}

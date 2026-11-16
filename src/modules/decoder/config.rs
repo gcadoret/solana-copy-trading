@@ -1,5 +1,5 @@
 use crate::modules::decoder::pump_fun::config::{
-    PUMP_FUN_BUY, PUMP_FUN_CREATE, PUMP_FUN_PROGRAM_ID_PUBKEY, PUMP_FUN_SELL,
+    PUMP_FUN_BUY, PUMP_FUN_CREATE, PUMP_FUN_PROGRAM_ID_PUBKEY, PUMP_FUN_SELL, PUMP_FUN_SELL_V2,
 };
 use dashmap::DashSet;
 use solana_sdk::pubkey::Pubkey;
@@ -16,7 +16,7 @@ pub static PROGRAM_ID_PUBKEYS: [Pubkey; 1] = [PUMP_FUN_PROGRAM_ID_PUBKEY];
 pub static DISCRIMINATORS: LazyLock<HashMap<Pubkey, &[&[u8]]>> = LazyLock::new(|| {
     HashMap::from([(
         PUMP_FUN_PROGRAM_ID_PUBKEY,
-        [PUMP_FUN_CREATE, PUMP_FUN_BUY, PUMP_FUN_SELL].as_slice(),
+        [PUMP_FUN_CREATE, PUMP_FUN_BUY, PUMP_FUN_SELL, PUMP_FUN_SELL_V2].as_slice(),
     )])
 });
 
