@@ -34,6 +34,7 @@ impl TransactionDecoder {
             filter_wallets: Vec::new(),
             details: Vec::new(),
             trade: None,
+            trades: Vec::new(),
         };
         if let Err(error) = Self::inspect(transaction, wallets, &mut report) {
             report.details.push(InstructionDiagnostic {
@@ -46,6 +47,7 @@ impl TransactionDecoder {
                 reason: format!("{error:#}"),
             });
             report.trade = None;
+            report.trades.clear();
             for detail in &mut report.details {
                 if detail.category == DecodeCategory::ObservedTrade {
                     detail.category = DecodeCategory::DecodeError;
@@ -120,7 +122,7 @@ impl TransactionDecoder {
             "inner instruction group refers to a missing outer instruction"
         );
         let mut recognized_program = false;
-        let mut candidate_count = 0;
+        let mut used_events = std::collections::HashSet::new();
         for (location, program_index, accounts, data) in &instructions {
             let program = *keys
                 .get(*program_index as usize)
@@ -195,16 +197,15 @@ impl TransactionDecoder {
                     detail.actual_user.is_some(),
                     "supported swap has no IDL user field"
                 );
-                candidate_count += 1;
-                anyhow::ensure!(
-                    candidate_count == 1,
-                    "multiple target swaps in one transaction; single-trade decoder cannot represent them"
-                );
                 let event = if status == TradeStatus::Success {
                     PumpFunDecoder::matching_trade_event(info, &keys, accounts, data)?
                 } else {
                     Vec::new()
                 };
+                anyhow::ensure!(
+                    used_events.insert(event.clone()),
+                    "multiple target swaps share an ambiguous event"
+                );
                 let instruction = PumpFunDecoder::parse_instruction(
                     &status,
                     &FilteredInstruction { accounts, data, event },
@@ -213,6 +214,7 @@ impl TransactionDecoder {
                     &meta.post_token_balances,
                 )?;
                 report.trade = Some(ParsedTransaction {
+                    instruction_path: location.clone(),
                     status,
                     signature: info.signature.clone(),
                     instruction,
@@ -220,6 +222,7 @@ impl TransactionDecoder {
                     slot: update.slot as i32,
                     priority_fee: PriorityFeeCache::get(),
                 });
+                report.trades.push(report.trade.as_ref().unwrap().clone());
                 detail.category = DecodeCategory::ObservedTrade;
                 detail.reason = "swap user matches a monitored wallet and event identity matches the instruction".into();
                 Ok(())
@@ -257,6 +260,7 @@ impl TransactionDecoder {
             .any(|d| d.category == DecodeCategory::DecodeError)
         {
             report.trade = None;
+            report.trades.clear();
             for d in &mut report.details {
                 if d.category == DecodeCategory::ObservedTrade {
                     d.category = DecodeCategory::DecodeError;
@@ -265,6 +269,9 @@ impl TransactionDecoder {
                             .into();
                 }
             }
+        }
+        if report.trades.len() != 1 {
+            report.trade = None;
         }
         Ok(())
     }

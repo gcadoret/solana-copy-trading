@@ -9,8 +9,9 @@ pub struct FilteredInstruction<'a> {
     pub event: Vec<u8>,
 }
 
-#[derive(Debug)]
+#[derive(Debug, Clone)]
 pub struct ParsedTransaction {
+    pub instruction_path: String,
     pub status: TradeStatus,
     pub signature: Vec<u8>,
     pub instruction: ParsedInstruction,
@@ -19,7 +20,7 @@ pub struct ParsedTransaction {
     pub priority_fee: u64,
 }
 
-#[derive(Debug, Default)]
+#[derive(Debug, Default, Clone)]
 pub struct QuoteFees {
     pub protocol: Decimal,
     pub creator: Decimal,
@@ -28,7 +29,7 @@ pub struct QuoteFees {
     pub cashback: Decimal,
 }
 
-#[derive(Debug)]
+#[derive(Debug, Clone)]
 pub struct ParsedInstruction {
     pub program_id: Pubkey,
     pub wallet: Pubkey,

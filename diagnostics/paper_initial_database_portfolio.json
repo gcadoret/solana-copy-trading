@@ -1,0 +1,24 @@
+{
+  "last_recorded_valuation": null,
+  "state": {
+    "cash": "1000",
+    "gap_count": 0,
+    "high_water": "1000",
+    "inventories": {},
+    "last_slots": {},
+    "max_drawdown": "0",
+    "movements": [],
+    "orders": {},
+    "positions": {},
+    "settings": {
+      "buy_amount": "25",
+      "delay_seconds": 2,
+      "fee_bps": "100",
+      "initial": "1000",
+      "max_positions": 5,
+      "max_price_age_seconds": 15,
+      "network_sol": "0.000005",
+      "slippage_percent": "1"
+    }
+  }
+}

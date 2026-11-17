@@ -159,6 +159,7 @@ impl GeyserStream {
 
             let result =
                 Self::transaction(filter.clone(), CommitmentLevel::Processed, "TARGET").await;
+            crate::paper_trading::runtime::gap().await;
             let connection_duration = connection_started.elapsed();
             let error = match result {
                 Ok(()) => "Yellowstone subscription ended".to_string(),
@@ -248,41 +249,58 @@ impl GeyserStream {
                 .lock()
                 .expect("decode counter lock poisoned")
                 .record(report.category);
-            let parsed_transaction = report.trade;
+            if report.details.iter().any(|detail| {
+                use crate::modules::decoder::diagnostics::DecodeCategory;
+                detail.category == DecodeCategory::DecodeError
+                    || (matches!(
+                        detail.category,
+                        DecodeCategory::UnsupportedInstruction | DecodeCategory::UnsupportedProgram
+                    ) && detail
+                        .actual_user
+                        .is_some_and(|user| wallets.contains(&user)))
+            }) {
+                crate::paper_trading::runtime::gap().await;
+            }
+            for trade in &report.trades {
+                crate::paper_trading::runtime::submit(trade).await?;
+            }
+            let parsed_transactions = report.trades;
 
-            if let Some(parsed_transaction) = parsed_transaction {
+            if !parsed_transactions.is_empty() {
                 let is_new = RECENT_SIGNATURES
                     .lock()
                     .expect("recent transaction signature lock poisoned")
-                    .insert(&parsed_transaction.signature);
+                    .insert(&parsed_transactions[0].signature);
                 if !is_new {
                     tracing::debug!(
-                        signature = %bs58::encode(&parsed_transaction.signature).into_string(),
+                        signature = %bs58::encode(&parsed_transactions[0].signature).into_string(),
                         "Ignoring duplicate Yellowstone transaction"
                     );
                     continue;
                 }
 
-                tracing::info!(
-                    action = ?parsed_transaction.instruction.action,
-                    wallet = %parsed_transaction.instruction.wallet,
-                    mint = %parsed_transaction.instruction.mint,
-                    quote_mint = %parsed_transaction.instruction.quote_mint,
-                    quote_decimals = parsed_transaction.instruction.quote_decimals,
-                    quote_amount = %parsed_transaction.instruction.quote_amount,
-                    protocol_fee = %parsed_transaction.instruction.quote_fees.protocol,
-                    creator_fee = %parsed_transaction.instruction.quote_fees.creator,
-                    buyback_fee = %parsed_transaction.instruction.quote_fees.buyback,
-                    holder_rewards = %parsed_transaction.instruction.quote_fees.holder_rewards,
-                    cashback = %parsed_transaction.instruction.quote_fees.cashback,
-                    token_amount = %parsed_transaction.instruction.token_amount,
-                    price = %parsed_transaction.instruction.price,
-                    network_fee_sol = %parsed_transaction.tx_fee,
-                    status = ?parsed_transaction.status,
-                    slot = parsed_transaction.slot,
-                    signature = %bs58::encode(&parsed_transaction.signature).into_string(),
-                    "Observed target trade; execution is disabled"
-                );
+                for parsed_transaction in parsed_transactions {
+                    tracing::info!(
+                        action = ?parsed_transaction.instruction.action,
+                        wallet = %parsed_transaction.instruction.wallet,
+                        mint = %parsed_transaction.instruction.mint,
+                        quote_mint = %parsed_transaction.instruction.quote_mint,
+                        quote_decimals = parsed_transaction.instruction.quote_decimals,
+                        quote_amount = %parsed_transaction.instruction.quote_amount,
+                        protocol_fee = %parsed_transaction.instruction.quote_fees.protocol,
+                        creator_fee = %parsed_transaction.instruction.quote_fees.creator,
+                        buyback_fee = %parsed_transaction.instruction.quote_fees.buyback,
+                        holder_rewards = %parsed_transaction.instruction.quote_fees.holder_rewards,
+                        cashback = %parsed_transaction.instruction.quote_fees.cashback,
+                        token_amount = %parsed_transaction.instruction.token_amount,
+                        price = %parsed_transaction.instruction.price,
+                        network_fee_sol = %parsed_transaction.tx_fee,
+                        status = ?parsed_transaction.status,
+                        slot = parsed_transaction.slot,
+                        signature = %bs58::encode(&parsed_transaction.signature).into_string(),
+                        "Observed target trade; execution is disabled"
+                    );
+                }
             }
         }
     }

@@ -75,17 +75,19 @@ Chaque événement reçu est classifié; les rejets détaillés sont au niveau D
 
 Rejeu hors réseau : `cargo run --locked --offline --example diagnose_transactions`. Tests : `cargo test --locked --offline`. Aucune clé ou connexion gRPC n'est nécessaire pour ce rejeu.
 
-## Paper trading — étape distincte, non implémentée
+## V2 � paper trading strictement virtuel
 
-La simulation RPC historique valide l'exécution d'une transaction construite; elle ne simule ni portefeuille ni performance, et n'est pas appelée par ce prototype. La phase paper trading devra être ajoutée comme moteur indépendant, sans appel de soumission ni clé :
+Le module ind�pendant `paper_trading` consomme d�sormais les �v�nements attribu�s aux wallets suivis. Il persiste sources, ordres, positions et mouvements dans PostgreSQL/Diesel, applique une latence, un slippage et un mod�le de frais explicites, et rejette les prix impossibles. `OBSERVE_ONLY=true` reste obligatoire : aucun ancien module d'ex�cution n'est r�activ�.
 
-- portefeuille virtuel et registre d'événements immuable, initialisés avec un solde virtuel explicite;
-- règles explicites de conversion taille cible → quantité, prix exécuté estimé et politique sur les transactions manquées;
-- slippage configurable appliqué au prix observé, frais réseau/protocole estimés et inscrits séparément;
-- inventaire par mint, valorisation réalisée/non réalisée, cash restant et P&L calculé depuis le registre;
-- tests déterministes sur prix, frais, slippage, achats, ventes partielles et cas d'erreur, sans confondre résultats estimés et transactions on-chain.
+Voir le [guide V2](diagnostics/PAPER_TRADING_V2.md) pour la configuration, la migration d�di�e, les limites des prix publics et de l'inventaire du trader, les commandes Docker, la CLI et les tests ex�cut�s. Le moteur est activ� par `PAPER_TRADING_ENABLED=true`; sans ce param�tre l'observateur fonctionne sans PostgreSQL.
 
-Aucun portefeuille virtuel, prix futur, frais futurs ou P&L n'est simulé dans la présente étape.
+```powershell
+docker compose exec app cargo run --locked --bin copy-trade -- paper wallet
+docker compose exec app cargo run --locked --bin copy-trade -- paper operations
+docker compose exec app cargo run --locked --offline --example paper_replay
+```
+
+Le rejeu utilise une capture r�elle de cupsey et des prix synth�tiques ind�pendants explicitement �tiquet�s : c'est une validation comptable, pas une mesure de rentabilit� historique. Les ventes sans inventaire source fiable sont `SKIPPED_UNKNOWN_INVENTORY`; les ordres sans prix exploitable sont `SKIPPED_UNPRICED`.
 
 ## Tests et limites de vérification
 

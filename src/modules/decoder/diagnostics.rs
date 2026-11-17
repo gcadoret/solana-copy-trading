@@ -54,6 +54,7 @@ pub struct InstructionDiagnostic {
 }
 
 pub struct DecodeReport {
+    pub trades: Vec<ParsedTransaction>,
     pub category: DecodeCategory,
     // Intersection with resolved static + ALT account keys; never ownership evidence.
     pub filter_wallets: Vec<Pubkey>,

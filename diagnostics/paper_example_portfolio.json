@@ -1,0 +1,141 @@
+{
+  "public_prices": false,
+  "state": {
+    "cash": "974.749500",
+    "gap_count": 0,
+    "high_water": "1000",
+    "inventories": {
+      "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP:E7PmiRVuAABqtjYh48KEr2gUbDVFsceqrf2iqvzYpump": null
+    },
+    "last_slots": {
+      "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP:E7PmiRVuAABqtjYh48KEr2gUbDVFsceqrf2iqvzYpump": 470056502
+    },
+    "max_drawdown": "0.00049802475248",
+    "movements": [
+      {
+        "cash_delta": "-25.250500",
+        "key": "2G7fjodseoAf6kkYJd9Cjxb1wB3P6fVoP68TMZe33D7Yc4E1fsZjCPpbR1fL9uPT9DgL5ujVucYYzTPm8mX5pdK6:inner:2:30:6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
+        "reason": "BUY"
+      }
+    ],
+    "orders": {
+      "2G7fjodseoAf6kkYJd9Cjxb1wB3P6fVoP68TMZe33D7Yc4E1fsZjCPpbR1fL9uPT9DgL5ujVucYYzTPm8mX5pdK6:inner:2:30:6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP": {
+        "due_at": 102,
+        "execution_price_usdc": "0.0000202",
+        "fees_usdc": "0.250500",
+        "filled_quantity": "1237623.762376",
+        "notional_usdc": "25",
+        "prices": {
+          "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": {
+            "fetched_at": 102,
+            "source": "synthetic delayed replay price, NOT a historical profitability measurement",
+            "usd": "7"
+          },
+          "E7PmiRVuAABqtjYh48KEr2gUbDVFsceqrf2iqvzYpump": {
+            "fetched_at": 102,
+            "source": "synthetic delayed replay price, NOT a historical profitability measurement",
+            "usd": "0.00002"
+          },
+          "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+            "fetched_at": 102,
+            "source": "synthetic delayed replay price, NOT a historical profitability measurement",
+            "usd": "1"
+          },
+          "So11111111111111111111111111111111111111112": {
+            "fetched_at": 102,
+            "source": "synthetic delayed replay price, NOT a historical profitability measurement",
+            "usd": "100"
+          }
+        },
+        "processed_at": 102,
+        "realized_usdc": "0",
+        "reference_usdc": {
+          "source_buyback": "24.41852",
+          "source_cashback": "0",
+          "source_creator": "25.703713",
+          "source_holder_rewards": "25.703713",
+          "source_network_fee": "1.000500",
+          "source_protocol": "48.837047",
+          "source_quote_amount": "5140.741746"
+        },
+        "sell_fraction": null,
+        "sequence": 1,
+        "source": {
+          "buy": true,
+          "instruction": "inner:2:30",
+          "mint": "E7PmiRVuAABqtjYh48KEr2gUbDVFsceqrf2iqvzYpump",
+          "quantity": "33453335.291151",
+          "quote_amount": "734.391678",
+          "quote_decimals": 6,
+          "quote_mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+          "received_at": 100,
+          "reference": {
+            "fee_currency": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+            "network_fee_sol": "0.010005",
+            "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+            "quote_fees": {
+              "buyback": "3.48836",
+              "cashback": "0",
+              "creator": "3.671959",
+              "holder_rewards": "3.671959",
+              "protocol": "6.976721"
+            }
+          },
+          "signature": "2G7fjodseoAf6kkYJd9Cjxb1wB3P6fVoP68TMZe33D7Yc4E1fsZjCPpbR1fL9uPT9DgL5ujVucYYzTPm8mX5pdK6",
+          "slot": 470056502,
+          "token_decimals": 6,
+          "wallet": "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP"
+        },
+        "status": "FILLED"
+      }
+    },
+    "positions": {
+      "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP:E7PmiRVuAABqtjYh48KEr2gUbDVFsceqrf2iqvzYpump": {
+        "buys": 1,
+        "cost": "25.250500",
+        "mint": "E7PmiRVuAABqtjYh48KEr2gUbDVFsceqrf2iqvzYpump",
+        "quantity": "1237623.762376",
+        "realized": "0",
+        "sells": 0,
+        "wallet": "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP"
+      }
+    },
+    "settings": {
+      "buy_amount": "25",
+      "delay_seconds": 2,
+      "fee_bps": "100",
+      "initial": "1000",
+      "max_positions": 5,
+      "max_price_age_seconds": 15,
+      "network_sol": "0.000005",
+      "slippage_percent": "1"
+    }
+  },
+  "summary": {
+    "buys": 1,
+    "by_wallet": {
+      "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP": {
+        "buys": 1,
+        "priced_positions_usdc": "24.75247524752",
+        "realized_usdc": "0",
+        "sells": 0,
+        "unpriced_positions": 0,
+        "unrealized_priced_usdc": "-0.49802475248"
+      }
+    },
+    "cash_usdc": "974.749500",
+    "closed_position_win_rate": null,
+    "gap_count": 0,
+    "ignored": {},
+    "max_drawdown": "0.00049802475248",
+    "net_pnl_usdc": "-0.49802475248",
+    "priced_capital_usdc": "999.50197524752",
+    "priced_positions_usdc": "24.75247524752",
+    "realized_usdc": "0",
+    "reliable": true,
+    "sells": 0,
+    "unpriced_positions": 0,
+    "unrealized_priced_usdc": "-0.49802475248"
+  },
+  "warning": "Historical source replayed with independent prices; virtual funds only, not historical returns or an executable fill."
+}
